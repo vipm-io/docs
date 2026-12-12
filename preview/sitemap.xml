@@ -132,4 +132,7 @@
       <url>
         <loc>https://docs.vipm.io/preview/troubleshooting/are-vipms-online-services-down/</loc>
       </url>
+      <url>
+        <loc>https://docs.vipm.io/preview/troubleshooting/labview-installation-directory-not-writable/</loc>
+      </url>
 </urlset>
